@@ -1,0 +1,7 @@
+DRC Rules Export File for PCB: C:\Users\lucas\Documents\Github\RFID_RS485\2.Hardware\ESP32_Programmer\ESP32_Prog_PCB.PcbDoc
+RuleKind=Clearance|RuleName=Clearance_Min|Scope=Board|Minimum=6.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_Min|Scope=Board|Minimum=0.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=10.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=8.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0

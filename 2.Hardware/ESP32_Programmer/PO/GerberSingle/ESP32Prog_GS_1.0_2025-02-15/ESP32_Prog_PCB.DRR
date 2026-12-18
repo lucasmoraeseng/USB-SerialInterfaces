@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ESP32_Prog_PCB.PcbDoc   15/02/2025  10:11:28
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : ESP32_Prog_PCB-RoundHoles.TXT
+ASCII SlotHoles File : ESP32_Prog_PCB-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      10mil (0.254mm)                                           Round             8         PTH        0.00inch (0.00mm)
+T2      12mil (0.3mm)                                             Round             43        PTH        0.00inch (0.00mm)
+T3      24mil (0.6mm)                                             Slot              4         PTH        0.00inch (0.00mm)
+T4      26mil (0.65mm)                                            Round             2         PTH        0.00inch (0.00mm)
+T5      38mil (0.965mm)                                           Round             23        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              80
+
+Total Processing Time (hh:mm:ss) : 00:00:00

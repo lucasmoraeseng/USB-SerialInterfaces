@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [ESP32_Prog_PCB.PcbDoc]
+   Generated File[ESP32_Prog_PCB-RoundHoles.TXT]
+   Generated File[ESP32_Prog_PCB-SlotHoles.TXT]
+   Generated File[ESP32_Prog_PCB.LDP]
+   Generated File[ESP32_Prog_PCB.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 10:11:28 On 15/02/2025
