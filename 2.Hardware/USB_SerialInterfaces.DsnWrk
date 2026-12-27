@@ -1,0 +1,6 @@
+[ProjectGroup]
+Version=1.0
+[Project1]
+ProjectPath=ESP32_Programmer\ESP32_Programmer.PrjPcb
+[Project2]
+ProjectPath=USB-SERIAL\USB-SERIAL.PrjPcb
